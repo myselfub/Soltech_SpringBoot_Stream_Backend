@@ -1,4 +1,5 @@
-# Groupware_eGovBoot
+# Soltech_SpringBoot_Stream_Backend
+솔텍시스템-사내프로젝트 Stream Backend API Server, SpringBoot
 
 Soltechsystem Groupware
 Back : Spring Boot
