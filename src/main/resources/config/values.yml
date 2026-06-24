@@ -1,0 +1,35 @@
+groupware:
+  kafka:
+    group:
+      id: "groupware"
+    topic:
+      create-names:
+        - "redis-save-item-topic"
+        - "jpa-upsert-all-file-topic"
+        - "jpa-upsert-atdc-by-atrz"
+        - "jpa-upsert-schdl-by-atrz"
+        - "jpa-upsert-vctn-by-atrz"
+    file:
+      redis:
+        save: "redis-save-item-topic"
+      jpa:
+        upsert-all-by-atrz: "jpa-upsert-all-file-topic"
+    atdc:
+      jpa:
+        upsert-by-atrz: "jpa-upsert-atdc-by-atrz"
+    schdl:
+      jpa:
+        upsert-by-atrz: "jpa-upsert-schdl-by-atrz"
+    vctn:
+      jpa:
+        upsert-by-atrz: "jpa-upsert-vctn-by-atrz"
+
+  security:
+    permit-urls:
+      - "/"
+      - "/login"
+      - "/favicon.ico"
+      - "/.well-known/**"
+      - "/css/**"
+      - "/js/**"
+      - "/images/**"
